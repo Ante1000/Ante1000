@@ -7,7 +7,7 @@
 
 ---
 
-### 🛠️ Scope?
+### 🛠️ Scope
 * 💻 **Technologies:** `[C++. Assembler, Basic]`
 * 🔧 **Project:** `[Vintage pooket computers, Ham radio stuff]`
 

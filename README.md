@@ -9,7 +9,7 @@
 
 ### 🛠️ Scope
 * 💻 **Technologies:** `[C++. Assembler, Basic]`
-* 🔧 **Project:** `Vintage pocket computers (Sharp PC-1500/1600/E500), ham radio (UHSDR/OVI40 firmware), ESP32`
+* 🔧 **Project:** `Vintage pocket computers (Sharp PC-1500/1600/E500), ham radio (UHSDR firmware), FLdigi with CW AI decoder, ESP32...`
 
 ### 📫 Contact
 * 📧 Email: `[alex_f4vts@gmail.com]`
